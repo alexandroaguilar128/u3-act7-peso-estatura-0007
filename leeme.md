@@ -1,5 +1,8 @@
 ## UIII Act 7 predicción con aprendizaje supervisado ML
 ### Alexandro Aguilar NC 0007
+## 1. Salud y cuerpo humano / Estatura y peso
+![alt text](image-4.png)
+
 ## Librerias a importar
 * numpy:	Operaciones matemáticas y arreglos
 * pandas:	Manejo de tablas de datos
